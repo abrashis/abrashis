@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ashish Acharya</h1>
+<h1 align="center">Hi 👋, I'm Ashis Acharya</h1>
 <h3 align="center">From design to code to camera, I create, lead, and inspire.</h3>
 
 <p align="center">
